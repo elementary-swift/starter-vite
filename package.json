@@ -7,7 +7,7 @@
   },
   "type": "module",
   "dependencies": {
-    "@bjorn3/browser_wasi_shim": "~0.4.2"
+    "uwasi": "^1.6.0"
   },
   "devDependencies": {
     "@elementary-swift/vite-plugin-swift-wasm": "~0.3.0",
