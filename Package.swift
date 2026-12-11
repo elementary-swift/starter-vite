@@ -5,8 +5,8 @@ let package = Package(
   name: "elementary-web-app",
   platforms: [.macOS(.v26)],
   dependencies: [
-    .package(url: "https://github.com/elementary-swift/elementary-ui.git", from: "0.9.0"),
-    .package(url: "https://github.com/swiftwasm/JavaScriptKit.git", from: "0.62.0"),
+    .package(url: "https://github.com/elementary-swift/elementary-ui.git", from: "0.10.0"),
+    .package(url: "https://github.com/swiftwasm/JavaScriptKit.git", from: "0.65.0"),
   ],
   targets: [
     .executableTarget(
@@ -17,6 +17,12 @@ let package = Package(
       swiftSettings: [
         .swiftLanguageMode(.v5)
       ],
+      linkerSettings: [
+        .unsafeFlags(
+          ["-Xlinker", "-z", "-Xlinker", "stack-size=8388608"],
+          .when(configuration: .debug)
+        )
+      ]
     )
   ]
 )
