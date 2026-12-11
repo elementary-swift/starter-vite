@@ -10,7 +10,7 @@
     "@bjorn3/browser_wasi_shim": "~0.4.2"
   },
   "devDependencies": {
-    "@elementary-swift/vite-plugin-swift-wasm": "~0.2.0",
+    "@elementary-swift/vite-plugin-swift-wasm": "~0.3.0",
     "vite": "^8.0.0"
   }
 }
